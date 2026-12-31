@@ -1,6 +1,6 @@
 # Ask the Corpus — Eval Report
 
-_2026-12-31T16:53:38+00:00 · commit `b6e03e1`_
+_2026-12-31T17:33:47+00:00 · commit `107bdb9`_
 
 _13 sources · 65 chunks · 60 cases · model `claude-haiku-4-5` · temp 0 · top-k 5_
 
@@ -11,7 +11,7 @@ _Gates: retrieval ≥ 85.0% · out-of-corpus refusal ≥ 90.0% · false refusal 
 | Retrieval accuracy (in-corpus) | 100.0% |
 | Out-of-corpus refusal accuracy | 100.0% |
 | False-refusal rate (in-corpus) | 5.1% |
-| Public claims stated correctly | 100.0% (2 case(s)) |
+| Public claims stated correctly | 100.0% (3 case(s)) |
 | Keyword groundedness (proxy) | 100.0% |
 | Overall pass rate | 96.7% |
 | Cases scored / total | 60 / 60 |
@@ -38,7 +38,7 @@ _Gates: retrieval ≥ 85.0% · out-of-corpus refusal ≥ 90.0% · false refusal 
 | tools-suite | ✅ | — | ✅ | — | ✅ |
 | bio-renaissance | ✅ | — | ✅ | — | ✅ |
 | bio-fields | ✅ | — | ✅ | — | ✅ |
-| bio-meta | ✅ | — | ✅ | — | ✅ |
+| bio-meta | ✅ | — | ✅ | ✅ | ✅ |
 | res-roles | ✅ | — | ✅ | — | ✅ |
 | res-mcp | ✅ | — | ✅ | — | ✅ |
 | res-ai | ✅ | — | ✅ | — | ✅ |
@@ -67,6 +67,7 @@ Cases that guard a figure published elsewhere on the site. The gate fails on any
 
 | id | stated correctly | what the answer said |
 | --- | :---: | --- |
+| bio-meta | ✅ | — |
 | res-count | ✅ | — |
 | home-tests | ✅ | — |
 

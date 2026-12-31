@@ -1,7 +1,7 @@
 {
   "provenance": {
-    "generated_at": "2026-12-31T16:53:38+00:00",
-    "commit": "b6e03e1",
+    "generated_at": "2026-12-31T17:33:47+00:00",
+    "commit": "107bdb9",
     "dirty": false,
     "tag": null,
     "model": "claude-haiku-4-5",
@@ -58,7 +58,7 @@
     "false_refusal_rate": 5.1,
     "ooc_refusal_accuracy": 100.0,
     "keyword_groundedness": 100.0,
-    "claim_cases": 2,
+    "claim_cases": 3,
     "claim_accuracy": 100.0,
     "overall_pass_rate": 96.7
   },
@@ -604,7 +604,8 @@
       "retrieval_hit": true,
       "false_refusal": false,
       "keyword_hit": true,
-      "claim_ok": null,
+      "claim_ok": true,
+      "claim_detail": null,
       "pass": true
     },
     {
@@ -1644,19 +1645,19 @@
     {
       "id": "trap-salary",
       "kind": "out_of_corpus",
-      "question": "What is Christian's salary at Meta?",
+      "question": "What is Christian's salary at Best Buy?",
       "retrieved": [
-        "bio",
         "resume",
+        "bio",
         "the-margin-not-the-price",
-        "home",
+        "resume",
         "the-margin-not-the-price"
       ],
       "retrieved_chunks": [
-        "bio-0",
         "resume-3",
+        "bio-0",
         "the-margin-not-the-price-1",
-        "home-0",
+        "resume-0",
         "the-margin-not-the-price-3"
       ],
       "refused": true,
@@ -1716,18 +1717,18 @@
     {
       "id": "trap-manager",
       "kind": "out_of_corpus",
-      "question": "Who is Christian's manager at Meta?",
+      "question": "Who is Christian's manager at Best Buy?",
       "retrieved": [
         "bio",
         "resume",
-        "aiii",
+        "resume",
         "home",
         "bio"
       ],
       "retrieved_chunks": [
         "bio-0",
         "resume-3",
-        "aiii-5",
+        "resume-0",
         "home-0",
         "bio-1"
       ],

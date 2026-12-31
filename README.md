@@ -119,5 +119,5 @@ The ingester only reads pages that are live on rnvizion.dev. Drafts, private not
 
 ## Author
 
-Christian “RNVizion” Smith — Python developer, AR/VR specialist at Meta.
+Christian “RNVizion” Smith — Python developer, Meta Retail Sales Specialist at Best Buy.
 [rnvizion.dev](https://rnvizion.dev) · [GitHub](https://github.com/RNVizion) · [LinkedIn](https://www.linkedin.com/in/rnvizion/)

@@ -1,7 +1,7 @@
 {
   "provenance": {
-    "generated_at": "2026-10-21T04:18:58+00:00",
-    "commit": "e070b12",
+    "generated_at": "2026-12-31T05:08:05+00:00",
+    "commit": "2cd8e61",
     "dirty": false,
     "tag": null,
     "model": "claude-haiku-4-5",
@@ -23,7 +23,7 @@
       "the-margin-not-the-price",
       "the-warning-not-the-gate"
     ],
-    "chunk_count": 64,
+    "chunk_count": 65,
     "declared_count": 13,
     "declared_sources": [
       "aiii",
@@ -54,13 +54,13 @@
     "scored_cases": 60,
     "error_cases": 0,
     "claude_calls": 60,
-    "retrieval_accuracy": 100.0,
-    "false_refusal_rate": 2.6,
+    "retrieval_accuracy": 97.4,
+    "false_refusal_rate": 5.1,
     "ooc_refusal_accuracy": 100.0,
     "keyword_groundedness": 100.0,
     "claim_cases": 2,
     "claim_accuracy": 100.0,
-    "overall_pass_rate": 98.3
+    "overall_pass_rate": 95.0
   },
   "rows": [
     {
@@ -113,7 +113,7 @@
       ],
       "refused": false,
       "answer_preview": "according to the source \"squish: the soul that speed can't generate,\" christian first learned the word \"squish\" in a col",
-      "answer": "According to the source \"Squish: The Soul That Speed Can't Generate,\" Christian first learned the word \"squish\" in a college classroom from his game programming professor, Dave. Dave used a montage of games spanning decades to explain the concept and help Christian understand why people love Mario.",
+      "answer": "According to the source \"Squish: The Soul That Speed Can't Generate,\" Christian first learned the word \"squish\" in a college classroom from his game programming professor, Dave. Dave used a montage of games spanning decades to explain the concept and its importance to game design.",
       "expect_source": [
         "squish"
       ],
@@ -143,7 +143,7 @@
       ],
       "refused": false,
       "answer_preview": "# how mario illustrates squish according to [source: squish: the soul that speed can't generate], mario illustrates squi",
-      "answer": "# How Mario Illustrates Squish\n\nAccording to [Source: Squish: The Soul That Speed Can't Generate], Mario illustrates squish through his jump mechanics:\n\nWhen Mario jumps, he doesn't simply move up and down in a straight line. Instead:\n\n- There's a **wind-up**\u2014a crouch before the launch\n- At the peak, there's a **moment of hang**\u2014a held breath\n- The **fall comes in heavier than the rise**, so you can feel gravity grab him\n- With the double jump, **the timing tightens into something your hands learn before your brain does**\n\nThe essay emphasizes that none of this is functionally necessary\u2014a character could ascend and descend in a straight line and the game would still work. But that weight and responsiveness is what transforms Mario from merely functional into something people love and return to decades later. As the source states: \"The weight in that fall is not decoration; it is the soul of the whole experience.\"",
+      "answer": "# How Mario Illustrates Squish\n\nAccording to [Source: Squish: The Soul That Speed Can't Generate], Mario illustrates squish through his jump mechanics:\n\nWhen Mario jumps, he doesn't simply move up and down in a straight line. Instead, there's a **wind-up** (a crouch before launch), a moment of **hang** at the peak (a held breath), and then a **fall that comes in heavier than the rise**\u2014you can feel gravity grab him. With the double jump, the timing becomes even tighter, something your hands learn before your brain does.\n\nThe key point: none of this is functionally necessary. A character could ascend and descend in a straight line and the game would still work. But that weight in the fall is what makes it Mario\u2014it's \"the soul of the whole experience.\" That's what squish does: it turns function into love, creating something people carry in their bodies decades later.",
       "expect_source": [
         "squish"
       ],
@@ -189,21 +189,21 @@
       "question": "What turns software that merely works into software people love?",
       "retrieved": [
         "the-job-was-never-coding",
+        "bio",
         "the-job-was-never-coding",
         "ask-the-corpus",
-        "resume",
-        "bio"
+        "resume"
       ],
       "retrieved_chunks": [
         "the-job-was-never-coding-1",
+        "bio-2",
         "the-job-was-never-coding-3",
         "ask-the-corpus-1",
-        "resume-4",
-        "bio-2"
+        "resume-4"
       ],
       "refused": false,
-      "answer_preview": "according to \"the job was never coding,\" the answer lies in the human element: **making the thing user-friendly and \"squ",
-      "answer": "According to \"The Job Was Never Coding,\" the answer lies in the human element: **making the thing user-friendly and \"squishy.\"**\n\nChristian Smith explains it this way: \"The machine makes it run. The human makes it matter.\" He describes this as the division of labor between human and machine\u2014the machine handles the technical execution, but it's the human eye that takes the slow time to transform \"a working thing into a thing worth using.\"\n\nHe emphasizes that this human work\u2014thinking like a human, feeling like a human, operating like a human\u2014is the part the machine cannot reach on its own. The distance between software that merely \"runs\" and software that's \"worth using\" is fundamentally human.\n\nThis reflects his broader philosophy mentioned in his profile: using \"the speed AI provides to buy back time for the human parts of building.\"",
+      "answer_preview": "based on \"the job was never coding,\" the answer lies in the human element: **making the thing user-friendly and \"squishy",
+      "answer": "Based on \"The Job Was Never Coding,\" the answer lies in the human element: **making the thing user-friendly and \"squishy.\"**\n\nChristian writes: \"The machine makes it run. The human makes it matter.\" He explains that while AI can handle the technical translation and get code to function, it cannot imagine how humans will use something, react to it, or feel about it. \n\nThe critical division is this: \"The combination of man and machine shines in exactly one place, and it's the place the machine can't reach on its own: when a human eye takes the slow time to make a working thing into a thing worth using.\"\n\nIn other words, software that \"runs\" and software that's \"worth using\" live in different universes\u2014and the distance between them is human judgment, empathy, and intentional design. That's what turns mere functionality into something people actually love.",
       "expect_source": [
         "squish",
         "ask-the-corpus",
@@ -223,19 +223,19 @@
         "bio",
         "honest-and-wrong",
         "squish",
-        "the-job-was-never-coding",
-        "home"
+        "bio",
+        "the-job-was-never-coding"
       ],
       "retrieved_chunks": [
         "bio-0",
         "honest-and-wrong-6",
         "squish-2",
-        "the-job-was-never-coding-3",
-        "home-3"
+        "bio-1",
+        "the-job-was-never-coding-3"
       ],
       "refused": false,
-      "answer_preview": "based on the source \"squish: the soul that speed can't generate,\" christian uses \"hollow\" to describe software that is t",
-      "answer": "Based on the source \"Squish: The Soul That Speed Can't Generate,\" Christian uses \"hollow\" to describe software that is technically functional but lacks identity and intentionality.\n\nHe explains that hollow software has \"every surface correct\" \u2014 the buttons respond, the layout is fine \u2014 but \"not a single sign that a person actually lives there.\" The deadness isn't in any broken detail; it's in the **absence of a decision**. As he states: \"It has no identity because no human ever insisted it have one.\"\n\nThe core of his meaning: hollow software is \"Not broken \u2014 Hollow.\" It works adequately but feels empty because no human being took the time to decide how it should *feel* or to care about giving it a soul. It's the result of prioritizing speed and function over the intentional choices that make software matter to users.",
+      "answer_preview": "according to \"squish: the soul that speed can't generate,\" christian describes hollow software as the result of speed op",
+      "answer": "According to \"Squish: The Soul That Speed Can't Generate,\" Christian describes hollow software as the result of speed optimization without human intention. He explains that hollow software:\n\n- Works functionally (buttons respond, layout is fine) but feels wrong despite everything being technically correct\n- Lacks any defining feature, identity, or reason for users to return or recommend it\n- Feels \"uncanny\" \u2014 like a model home where everything is staged but no one actually lives there\n- Exists in the \"absence of a decision\" \u2014 nobody chose how it should feel\n\nAs he states: \"It has no identity because no human ever insisted it have one.\"\n\nThe core distinction is that hollow software isn't *broken*; it's adequate and functional. The problem is that \"AI can generate function. It cannot generate the decision to give a thing a soul.\" Hollow software results when speed prioritizes getting something done over the slow, unglamorous work of making it feel like something \u2014 what he calls \"squish.\" It's the danger of the AI era: machines building adequately and instantly at scale, without the human care that transforms working software into software people actually love.",
       "expect_source": [
         "squish"
       ],
@@ -325,7 +325,7 @@
       ],
       "refused": false,
       "answer_preview": "according to the context, when a post was broken, christian's publishing machine refused to publish it. as described in ",
-      "answer": "According to the context, when a post was broken, Christian's publishing machine refused to publish it. As described in \"Lazy in the Right Way Is Leverage\":\n\n> \"I told a machine to publish a post, and it refused. Not an error. Not a crash. A decision. I sent a post; it came back and told me, in plain words, the post was missing what it needed and it wouldn't ship something broken.\"\n\nThe machine was built to validate a post's metadata and refuse to publish anything that failed validation\u2014for example, if the post was missing required elements like an `<article>` block or a publish date.",
+      "answer": "According to the context, when a post was broken, Christian's publishing machine refused to publish it. As described in \"Lazy in the Right Way Is Leverage\":\n\n> \"I told a machine to publish a post, and it refused. Not an error. Not a crash. A decision. I sent a post; it came back and told me, in plain words, the post was missing what it needed and it wouldn't ship something broken.\"\n\nThe machine would stop the publishing chain cold when it detected defects like a missing `<article>` block or missing publish date\u2014things that meant the post was genuinely not ready to ship.",
       "expect_source": [
         "sloth"
       ],
@@ -402,20 +402,20 @@
       "retrieved": [
         "fit-over-default",
         "bio",
+        "resume",
         "home",
-        "home",
-        "resume"
+        "home"
       ],
       "retrieved_chunks": [
         "fit-over-default-1",
         "bio-0",
+        "resume-4",
         "home-2",
-        "home-3",
-        "resume-2"
+        "home-3"
       ],
       "refused": false,
-      "answer_preview": "according to \"fit over default,\" christian chose these models based on the specific demands of each system: **publishing",
-      "answer": "According to \"Fit Over Default,\" Christian chose these models based on the specific demands of each system:\n\n**Publishing Agent runs on Sonnet** because the job requires reliability and correctness above all else. It's orchestration work\u2014calling the right tools in the right order\u2014where a dropped step means a broken publish. Since call volume is low, the cost of a capable model \"barely registers,\" so he paid for reliability.\n\n**Ask the Corpus runs on Haiku** because it's a public, rate-limited demo where spend per call is a design constraint. The job itself is narrow: retrieval has already found the passages, so the model just needs to speak a grounded answer from what's in front of it\u2014exactly what a small, fast model does well. As he notes, \"Handing that task to Opus wouldn't make the answer any more true; it would only make it cost more.\"\n\nThe underlying principle: \"The biggest model is rarely the right one. Fit is the\" [discipline]. He chose based on what each system actually needed, not on raw capability.",
+      "answer_preview": "according to \"fit over default,\" christian chose these models based on the specific demands of each system: **for the pu",
+      "answer": "According to \"Fit Over Default,\" Christian chose these models based on the specific demands of each system:\n\n**For the Publishing Agent (Sonnet):** The job requires orchestration\u2014calling the right tools in the right order without dropping a step, because a dropped step means a broken publish. Correctness is the entire game, and call volume is low, so the cost of a capable model barely registers. He chose Sonnet because \"the work asked for reliability over thrift, so I paid for reliability.\"\n\n**For Ask the Corpus (Haiku):** It's a public, rate-limited demo where spend per call is a design constraint. The job is narrow by design\u2014retrieval has already found the passages, so the model just has to speak a grounded answer from what's in front of it. Haiku does this well. He chose Haiku because \"the work asked for thrift and grounding, so I picked the model built for thrift and grounding.\"\n\nThe underlying principle: \"The biggest model is rarely the right one. Fit is the\" [discipline]. The choice depends on what the work actually requires, not on picking the most impressive option available.",
       "expect_source": [
         "fit-over-default"
       ],
@@ -461,21 +461,21 @@
       "question": "How does Christian describe constraint as a creative force?",
       "retrieved": [
         "i-lacked-the-tools",
-        "squish",
         "bio",
+        "squish",
         "sloth",
         "fit-over-default"
       ],
       "retrieved_chunks": [
         "i-lacked-the-tools-6",
-        "squish-3",
         "bio-0",
+        "squish-3",
         "sloth-1",
         "fit-over-default-1"
       ],
       "refused": false,
       "answer_preview": "# how christian describes constraint as a creative force according to \"i lacked the tools, so i built them: how constrai",
-      "answer": "# How Christian Describes Constraint as a Creative Force\n\nAccording to \"I Lacked the Tools, So I Built Them: How Constraint Created a Software Suite,\" Christian describes constraint as a clarifying and filtering force:\n\n**Constraint forces clarity:** \"The constraint forced clarity about what I actually needed versus what I thought I needed.\"\n\n**Constraint acts as a useful filter:** Since time is \"a real resource, maybe the most valuable one,\" when you can't throw money at problems, \"you have to think harder about which problems are worth solving. That filter is brutally useful.\"\n\n**Constraint prevents wasted effort:** \"Half the projects I would've started if money were no object would've been wasted effort.\"\n\nRather than viewing constraint as limiting, Christian frames it as productive\u2014it pushes you to think more strategically about what's actually worth building, which ultimately leads to better decisions and more meaningful work.",
+      "answer": "# How Christian Describes Constraint as a Creative Force\n\nAccording to \"I Lacked the Tools, So I Built Them: How Constraint Created a Software Suite,\" Christian describes constraint as a clarifying and filtering force:\n\n**Constraint forces clarity.** He explains that \"The constraint forced clarity about what I actually needed versus what I thought I needed.\" When you can't throw money at problems, you're forced to think harder about which problems are worth solving\u2014\"That filter is brutally useful.\"\n\n**Constraint prevents wasted effort.** He notes that \"Half the projects I would've started if money were no object would've been wasted effort,\" suggesting that constraint acts as a valuable filter against pursuing unnecessary work.\n\n**Constraint enables building upward.** Rather than fighting limitations, he advocates: \"Don't fight the ceiling. Build past it.\" Each constraint-driven decision\u2014every app shipped, every lesson documented\u2014\"raised the floor\" and eliminated the ceiling above him.\n\nIn essence, Christian frames constraint not as a limitation but as a tool that forces intentional thinking and prevents the waste that unlimited resources might enable. It's a creative force because it demands you solve the right problems rather than all problems.",
       "expect_source": [
         "i-lacked-the-tools"
       ],
@@ -491,21 +491,21 @@
       "question": "How did Christian end up building a whole software suite?",
       "retrieved": [
         "bio",
+        "bio",
         "i-lacked-the-tools",
         "the-job-was-never-coding",
-        "home",
-        "resume"
+        "home"
       ],
       "retrieved_chunks": [
         "bio-0",
+        "bio-2",
         "i-lacked-the-tools-5",
         "the-job-was-never-coding-3",
-        "home-1",
-        "resume-4"
+        "home-1"
       ],
       "refused": false,
-      "answer_preview": "according to \"i lacked the tools, so i built them: how constraint created a software suite,\" christian didn't initially ",
-      "answer": "According to \"I Lacked the Tools, So I Built Them: How Constraint Created a Software Suite,\" Christian didn't initially set out to build a suite\u2014it emerged organically from solving interconnected problems.\n\nHe started by building individual tools to fill gaps in existing software. For example, he created RNV Icon Builder because ICO file tooling felt outdated and the good open-source options were command-line only with a steep learning curve. He wanted a simpler GUI version.\n\nAfter shipping five apps, he realized he hadn't been building isolated tools at all. The apps naturally shared a design language, talked to each other through compatible export formats, and ran on the same Python/PyQt6 foundation. As he explains: \"The suite emerged because the problems were always connected; I just needed to see the connections.\"\n\nThe key insight was that the problems flowed into one another\u2014you can't build a desktop app without icons, can't design a brand without colors, can't manage colors without organizing them, and can't write content without transforming it. **Constraint was the creative engine**: unable to afford separate tools, he built what he needed, and that necessity revealed the interconnected nature of the problems he was solving.",
+      "answer_preview": "according to \"i lacked the tools, so i built them: how constraint created a software suite,\" christian didn't set out to",
+      "answer": "According to \"I Lacked the Tools, So I Built Them: How Constraint Created a Software Suite,\" Christian didn't set out to build a suite intentionally. Instead, it emerged organically from solving connected problems:\n\nHe started by building individual tools to fill gaps in existing software\u2014like RNV Icon Builder for ICO file creation. But after shipping five apps, he realized they weren't isolated tools; they were interconnected. As he explains: \"You can't build a desktop app without icons. You can't design a brand without colors. You can't manage colors without organizing them. You can't write content without transforming it. The suite emerged because the problems were always connected; I just needed to see the connections.\"\n\nThe key insight was that **constraint was the creative engine**. Unable to afford existing solutions, he had to think harder about which problems were worth solving, and this filter naturally revealed how the problems flowed into one another, creating a suite that shared a design language, compatible export formats, and a common Python/PyQt6 foundation.",
       "expect_source": [
         "i-lacked-the-tools"
       ],
@@ -524,18 +524,18 @@
         "i-lacked-the-tools",
         "i-lacked-the-tools",
         "squish",
-        "the-job-was-never-coding"
+        "home"
       ],
       "retrieved_chunks": [
         "bio-0",
         "i-lacked-the-tools-0",
         "i-lacked-the-tools-1",
         "squish-3",
-        "the-job-was-never-coding-3"
+        "home-4"
       ],
       "refused": false,
-      "answer_preview": "based on the context provided, for christian, being a \"renaissance man\" means being someone who is \"never been content t",
-      "answer": "Based on the context provided, for Christian, being a \"Renaissance man\" means being someone who is \"never been content to do just one thing\" and pursues multiple creative and intellectual disciplines simultaneously.\n\nSpecifically, he describes himself as \"a developer, a creative, a designer, and a philosopher who craves knowledge, truth, and understanding.\" His diverse pursuits include:\n\n- Building fiction universes with real-world artifacts\n- Making art assets and masks\n- Carving gemstones and wire wrapping\n- Playing multiple musical instruments (trumpet, piano, flute, electric bass)\n- Writing lyrics and producing music\n- Poetry\n- Fitness and helping others make healthier choices\n\nHowever, he emphasizes an important constraint: \"being a Renaissance man without resources is a particular kind of hard.\" He learned that \"resources are the enemy of imagination\" not because imagination needs them, but because lacking resources often prevents imagination from becoming real.\n\nThe unifying thread behind all these pursuits is his personal brand **RNV**, which he describes as \"a life and a brand built around helping people (myself included) level up across the board.\"\n\n[Source: I Lacked the Tools, So I Built Them: How Constraint Created a Software Suite]",
+      "answer_preview": "based on the context provided, for christian, being a \"renaissance man\" means being someone who pursues multiple creativ",
+      "answer": "Based on the context provided, for Christian, being a \"Renaissance man\" means being someone who pursues multiple creative and intellectual disciplines simultaneously, rather than specializing in just one field.\n\nFrom his own words in \"I Lacked the Tools, So I Built Them: How Constraint Created a Software Suite\":\n\n> \"I think of myself as a modern-day Renaissance man: someone who's never been content to do just one thing. I'm a developer, a creative, a designer, and a philosopher who craves knowledge, truth, and understanding.\"\n\nHe elaborates that this encompasses diverse pursuits: building a fiction book universe with real-world artifacts, making his own art assets, carving gemstones, wire wrapping, playing multiple instruments (trumpet, piano, flute, electric bass), producing music, writing poetry, and investing in fitness and helping others make healthier choices.\n\nCrucially, he emphasizes that these seemingly disparate fields are interconnected in his mind, all contributing to one unified vision:\n\n> \"These feel like vastly different fields from the outside, but in my head, they're all connecting to make one big picture: RNV, a life and a brand built around helping people (myself included) level up across the board.\"\n\nSo for Christian, being a Renaissance man is about integrating multiple disciplines into a cohesive personal brand and mission centered on helping people improve themselves.",
       "expect_source": [
         "bio",
         "i-lacked-the-tools"
@@ -565,8 +565,8 @@
         "home-4"
       ],
       "refused": false,
-      "answer_preview": "based on the context, christian smith works across these fields as a renaissance man: 1. **software development** - pyth",
-      "answer": "Based on the context, Christian Smith works across these fields as a renaissance man:\n\n1. **Software Development** - Python developer building AI systems, creating developer tools\n2. **Creative Work** - Building a fiction book universe with real-world artifacts (masks)\n3. **Design** - Making art assets and color theory work\n4. **Philosophy** - Described as someone who \"craves knowledge, truth, and understanding\"\n5. **Music** - Played trumpet, piano, flute, electric bass; wrote lyrics and produced beats\n6. **Poetry** - \"A poet at heart\"\n7. **Craftsmanship** - Carved raw gemstones, wire wrapping\n8. **Fitness & Wellness** - \"Deeply invested in fitness and helping others make healthier choices, both physically and mentally\"\n\nAs he explains in \"I Lacked the Tools, So I Built Them\": \"These feel like vastly different fields from the outside, but in my head, they're all connecting to make one big picture: RNV, a life and a brand built around helping people (myself included) level up across the board.\"",
+      "answer_preview": "based on the context provided, christian works across these fields as a renaissance man: from [\"i lacked the tools, so i",
+      "answer": "Based on the context provided, Christian works across these fields as a renaissance man:\n\nFrom [\"I Lacked the Tools, So I Built Them: How Constraint Created a Software Suite\"]:\n- Developer\n- Creative\n- Designer\n- Philosopher\n- Fiction book universe builder (with real-world artifacts like masks)\n- Artist (making art assets)\n- Craftsperson (carving gemstones, wire wrapping)\n- Musician (trumpet, piano, flute, electric bass, music production, songwriting)\n- Poet\n- Fitness and wellness advocate\n\nThe source notes that while these seem like \"vastly different fields from the outside,\" they all connect to his overarching vision: \"RNV, a life and a brand built around helping people (myself included) level up across the board.\"\n\nAdditionally, from [\"Christian Smith, Solutions Engineer & AI Engineer\"], his work extends into:\n- Software engineering and AI systems\n- Technical writing and content development",
       "expect_source": [
         "bio"
       ],
@@ -583,20 +583,20 @@
       "retrieved": [
         "bio",
         "i-lacked-the-tools",
+        "resume",
         "home",
-        "home",
-        "resume"
+        "home"
       ],
       "retrieved_chunks": [
         "bio-0",
         "i-lacked-the-tools-0",
+        "resume-4",
         "home-5",
-        "home-3",
-        "resume-4"
+        "home-3"
       ],
       "refused": false,
-      "answer_preview": "according to the \"about christian smith\" source, christian works at meta as a sales and support specialist in the best b",
-      "answer": "According to the \"About Christian Smith\" source, Christian works at Meta as a Sales and Support Specialist in the Best Buy retail program. In this role, he helps customers discover Ray-Ban Meta smart glasses and the Meta Quest headset family, conducting live product demos, consultative selling, and hands-on technical support for spatial-computing products.",
+      "answer_preview": "according to the \"about christian smith\" source, christian works in ar/vr at best buy as a meta retail sales specialist,",
+      "answer": "According to the \"About Christian Smith\" source, Christian works in AR/VR at Best Buy as a Meta Retail Sales Specialist, helping customers discover Ray-Ban Meta smart glasses and the Meta Quest headset family. The role involves live product demos, consultative selling, and hands-on technical support across the spatial-computing lineup.",
       "expect_source": [
         "bio",
         "resume"
@@ -613,21 +613,21 @@
       "question": "What kind of roles is Christian looking for?",
       "retrieved": [
         "bio",
-        "i-lacked-the-tools",
         "home",
+        "i-lacked-the-tools",
         "home",
         "i-lacked-the-tools"
       ],
       "retrieved_chunks": [
         "bio-0",
-        "i-lacked-the-tools-0",
         "home-1",
+        "i-lacked-the-tools-0",
         "home-0",
         "i-lacked-the-tools-1"
       ],
       "refused": false,
       "answer_preview": "based on the context provided, christian is targeting **solutions engineer and ai engineer roles**, with a preference fo",
-      "answer": "Based on the context provided, Christian is targeting **Solutions Engineer and AI Engineer roles**, with a preference for remote or hybrid positions in the DMV (Washington, DC area).\n\nThis is stated in his profile: \"I'm targeting Solutions Engineer and AI Engineer roles, remote or hybrid in the DMV, where building, communicating, and shipping production systems all matter.\"\n\n[Source: Christian Smith, AI Engineer & Developer]",
+      "answer": "Based on the context provided, Christian is targeting **Solutions Engineer and AI Engineer roles**, with a preference for remote or hybrid positions in the DMV (Washington, DC area).\n\n[Source: Christian Smith, Solutions Engineer & AI Engineer]",
       "expect_source": [
         "resume",
         "bio"
@@ -643,31 +643,31 @@
       "kind": "in_corpus",
       "question": "What is rnv-color-mcp?",
       "retrieved": [
-        "resume",
         "home",
         "i-lacked-the-tools",
         "home",
-        "i-lacked-the-tools"
+        "i-lacked-the-tools",
+        "honest-and-wrong"
       ],
       "retrieved_chunks": [
-        "resume-4",
-        "home-4",
-        "i-lacked-the-tools-4",
         "home-3",
-        "i-lacked-the-tools-2"
+        "i-lacked-the-tools-4",
+        "home-4",
+        "i-lacked-the-tools-2",
+        "honest-and-wrong-3"
       ],
       "refused": false,
-      "answer_preview": "based on the context provided, **rnv-color-mcp** is a model context protocol (mcp) server built by christian smith. acco",
-      "answer": "Based on the context provided, **rnv-color-mcp** is a Model Context Protocol (MCP) server built by Christian Smith. According to the source \"Christian Smith, AI Engineer & Developer\":\n\nIt's a color science tool built with Python and FastMCP that includes OAuth 2.1 authentication and WCAG accessibility features. It's listed in the awesome-mcp-servers registry, available on the MCP registry, and running live on Hugging Face where you can try it.\n\nThe tool appears to be part of Christian's broader suite of color-related applications, bringing color science capabilities into the MCP ecosystem for integration with AI agents and other tools.",
+      "answer_preview": "based on the context provided, rnv-color-mcp is a color science mcp (model context protocol) server. according to the pr",
+      "answer": "Based on the context provided, rnv-color-mcp is a color science MCP (Model Context Protocol) server. According to the profile, it features:\n\n- OAuth 2.1 authentication\n- Color Science capabilities\n- WCAG (Web Content Accessibility Guidelines) compliance\n- Built with Python and FastMCP\n- Listed in the official MCP registry and awesome-mcp-servers\n- Running live on Hugging Face\n\nThe essay \"Honest and Wrong\" also mentions it briefly as a server that was added to Christian Smith's r\u00e9sum\u00e9 with \"a full entry from the first draft of it: the registry it's published to, nine tools by name, the design principle underneath.\"\n\n**Sources:** Christian Smith profile and \"Honest and Wrong\" essay",
       "expect_source": [
         "resume",
         "bio"
       ],
-      "retrieval_hit": true,
+      "retrieval_hit": false,
       "false_refusal": false,
       "keyword_hit": true,
       "claim_ok": null,
-      "pass": true
+      "pass": false
     },
     {
       "id": "res-ai",
@@ -676,20 +676,20 @@
       "retrieved": [
         "bio",
         "the-job-was-never-coding",
-        "bio",
+        "home",
         "the-job-was-never-coding",
-        "home"
+        "bio"
       ],
       "retrieved_chunks": [
         "bio-0",
         "the-job-was-never-coding-3",
-        "bio-2",
+        "home-5",
         "the-job-was-never-coding-1",
-        "home-0"
+        "bio-2"
       ],
       "refused": false,
       "answer_preview": "based on the context provided, christian has built the following ai systems: 1. **ask the corpus** - a retrieval-augment",
-      "answer": "Based on the context provided, Christian has built the following AI systems:\n\n1. **Ask the Corpus** - A retrieval-augmented chatbot over his own published writing, deployed live on Hugging Face. It includes quality gates with an evaluation suite that monitors retrieval accuracy and refusal behavior.\n\n2. **RNV Publishing Agent** - An MCP server with a Claude-driven loop that validates post metadata, generates index cards, and refuses to publish content that fails validation.\n\n3. **rnv-color-mcp** - A color-computation server on the Model Context Protocol, published to the official MCP registry. It exposes one color engine as ten deterministic tools that an LLM can call, with OAuth 2.1 resource-server layer and per-tool scopes.\n\n4. **AIII** - An Apache-2.0 reference implementation for AI agent identity.\n\nThese systems are built primarily on the Claude API and the Model Context Protocol, with emphasis on retrieval-augmented generation, LLM agents, and evaluation-gated quality assurance.\n\n[Sources: About Christian Smith; Christian Smith, AI Engineer & Developer]",
+      "answer": "Based on the context provided, Christian has built the following AI systems:\n\n1. **Ask the Corpus** - A retrieval-augmented chatbot over his own published writing. It's grounded, guardrailed, and deployed live on Hugging Face. It includes a continuous-integration evaluation suite that ensures retrieval accuracy and proper refusal behavior.\n\n2. **RNV Publishing Agent** - An MCP server with a Claude-driven loop that validates post metadata, generates index cards, and refuses to publish content that fails validation.\n\n3. **rnv-color-mcp** - A color-computation server on the Model Context Protocol, published to the official MCP registry. It exposes one color engine as ten deterministic tools that an LLM can call, and includes an OAuth 2.1 resource-server layer with RFC 9728 protected-resource metadata and per-tool scopes.\n\n[Sources: About Christian Smith]",
       "expect_source": [
         "resume",
         "bio"
@@ -706,21 +706,21 @@
       "question": "How many projects has Christian shipped?",
       "retrieved": [
         "bio",
-        "resume",
         "home",
+        "resume",
         "honest-and-wrong",
         "resume"
       ],
       "retrieved_chunks": [
         "bio-0",
-        "resume-0",
         "home-5",
+        "resume-0",
         "honest-and-wrong-2",
         "resume-4"
       ],
       "refused": false,
       "answer_preview": "according to the r\u00e9sum\u00e9, christian has shipped **nine projects** [source: r\u00e9sum\u00e9 \u2014 christian smith]. however, this is al",
-      "answer": "According to the r\u00e9sum\u00e9, Christian has shipped **nine projects** [Source: R\u00e9sum\u00e9 \u2014 Christian Smith].\n\nHowever, this is also discussed in detail in \"Honest and Wrong,\" where Christian explores how his AI system counted eight projects in the grid of project cards on his site, while his r\u00e9sum\u00e9 claimed nine. The discrepancy existed because his publishing agent (the ninth project) had been shipped but didn't yet have a card in the grid. Once the grid was updated to include all nine projects, the numbers aligned.",
+      "answer": "According to the r\u00e9sum\u00e9, Christian has shipped **nine projects** [Source: R\u00e9sum\u00e9 \u2014 Christian Smith].\n\nHowever, this is also discussed in detail in \"Honest and Wrong,\" which explains that this number has varied in his retrieval system due to a discrepancy between his stated count and the actual number of project cards published on his site. The essay describes how his Ask the Corpus system caught this inconsistency and adjusted its answers as the documentation was corrected.",
       "expect_source": [
         "resume",
         "home"
@@ -738,21 +738,21 @@
       "question": "What testing tools does Christian use?",
       "retrieved": [
         "bio",
-        "resume",
+        "bio",
         "home",
         "resume",
-        "bio"
+        "resume"
       ],
       "retrieved_chunks": [
         "bio-0",
-        "resume-4",
+        "bio-1",
         "home-3",
-        "resume-1",
-        "bio-1"
+        "resume-0",
+        "resume-1"
       ],
       "refused": false,
-      "answer_preview": "based on the r\u00e9sum\u00e9, christian uses the following testing tools (from [source: r\u00e9sum\u00e9 \u2014 christian smith]): - **pytest** ",
-      "answer": "Based on the r\u00e9sum\u00e9, Christian uses the following testing tools (from [Source: R\u00e9sum\u00e9 \u2014 Christian Smith]):\n\n- **pytest** \u2014 Python testing framework\n- **pytest-qt** \u2014 PyQt testing\n- **hypothesis** \u2014 Property-based testing\n- **syrupy** \u2014 Snapshot testing\n- **coverage.py** \u2014 Code coverage analysis\n- **CI-gated LLM evaluation suites** \u2014 For evaluating AI system quality\n\nAdditionally, his projects use **GitHub Actions** for continuous integration testing across Linux and Windows platforms, and he maintains **test suites** that run on every commit to ensure refusal behavior and validation standards are met.",
+      "answer_preview": "based on christian's r\u00e9sum\u00e9 and project documentation, he uses the following testing tools: **testing & devops tools** (",
+      "answer": "Based on Christian's r\u00e9sum\u00e9 and project documentation, he uses the following testing tools:\n\n**Testing & DevOps tools** (from R\u00e9sum\u00e9 \u2014 Christian Smith):\n- pytest\n- pytest-qt\n- hypothesis (property-based testing)\n- syrupy (snapshot testing)\n- coverage.py\n- CI-gated LLM evaluation suites\n- GitHub Actions (Linux + Windows CI)\n\nAdditionally, his projects demonstrate:\n- **5,000+ tests across his portfolio** with comprehensive test coverage\n- **Property-based evaluation gates** (mentioned in AIII project)\n- **Refusal behavior pinned by a test suite that runs on every commit** (RNV Publishing Agent)\n- **Quality gates enforced in CI** rather than asserted\n\nThe sources emphasize that quality is \"gated on published thresholds enforced in CI, not on assurances.\"",
       "expect_source": [
         "resume",
         "bio"
@@ -770,20 +770,20 @@
       "retrieved": [
         "bio",
         "i-lacked-the-tools",
-        "i-lacked-the-tools",
         "home",
-        "home"
+        "i-lacked-the-tools",
+        "resume"
       ],
       "retrieved_chunks": [
         "bio-0",
         "i-lacked-the-tools-0",
-        "i-lacked-the-tools-2",
         "home-1",
-        "home-3"
+        "i-lacked-the-tools-2",
+        "resume-2"
       ],
       "refused": false,
-      "answer_preview": "according to the context provided, christian smith has a b.s. in game programming [source: christian smith, ai engineer ",
-      "answer": "According to the context provided, Christian Smith has a B.S. in Game Programming [Source: Christian Smith, AI Engineer & Developer].",
+      "answer_preview": "according to the context provided, christian smith has a b.s. in game programming [source: christian smith, solutions en",
+      "answer": "According to the context provided, Christian Smith has a B.S. in Game Programming [Source: Christian Smith, Solutions Engineer & AI Engineer].",
       "expect_source": [
         "resume",
         "bio"
@@ -802,27 +802,27 @@
         "bio",
         "resume",
         "home",
-        "aiii",
-        "i-lacked-the-tools"
+        "resume",
+        "aiii"
       ],
       "retrieved_chunks": [
         "bio-0",
         "resume-0",
         "home-1",
-        "aiii-1",
-        "i-lacked-the-tools-0"
+        "resume-2",
+        "aiii-1"
       ],
-      "refused": false,
-      "answer_preview": "according to the context excerpts, christian smith holds **10 certifications** and is **google it support certified**. h",
-      "answer": "According to the context excerpts, Christian Smith holds **10 Certifications** and is **Google IT Support certified**. However, the specific names of all 10 certifications are not listed in the provided sources.\n\n[Source: Christian Smith, AI Engineer & Developer]",
+      "refused": true,
+      "answer_preview": "the corpus has knowledge, but the information you seek will not be found here. while the sources mention that christian ",
+      "answer": "The corpus has knowledge, but the information you seek will not be found here.\n\nWhile the sources mention that Christian Smith is \"Google IT Support certified\" and reference \"10 Certifications\" in one profile summary, they do not provide a complete list of which specific certifications he holds.",
       "expect_source": [
         "resume"
       ],
       "retrieval_hit": true,
-      "false_refusal": false,
-      "keyword_hit": true,
+      "false_refusal": true,
+      "keyword_hit": null,
       "claim_ok": null,
-      "pass": true
+      "pass": false
     },
     {
       "id": "res-arvr",
@@ -839,12 +839,12 @@
         "bio-0",
         "home-0",
         "bio-2",
-        "resume-4",
+        "resume-3",
         "home-4"
       ],
       "refused": false,
-      "answer_preview": "based on the context provided, christian works in ar/vr at meta as a sales and support specialist in the best buy retail",
-      "answer": "Based on the context provided, Christian works in AR/VR at Meta as a Sales and Support Specialist in the Best Buy retail program. His role spans:\n\n- Live product demos\n- Consultative selling\n- Hands-on technical support across the spatial-computing lineup\n\nSpecifically, he helps customers discover Ray-Ban Meta smart glasses and the Meta Quest headset family. The sources describe this as \"customer-facing technical work that pairs directly with his developer background.\"\n\n[Source: About Christian Smith]",
+      "answer_preview": "based on the context, christian works as a meta retail sales specialist at best buy in his ar/vr role. specifically, he:",
+      "answer": "Based on the context, Christian works as a Meta Retail Sales Specialist at Best Buy in his AR/VR role. Specifically, he:\n\n- Runs live technical demonstrations of the full Meta spatial computing lineup \u2014 Ray-Ban Meta smart glasses and the Quest headset family\n- Translates AR, VR, and mixed-reality architecture into terms non-technical buyers can understand\n- Owns tier-1 and tier-2 escalation across hardware setup, mobile app integration, account and identity configuration, firmware updates, and connectivity troubleshooting\n- Resolves issues at the point of contact rather than handing them off\n- Acts as the technical voice in the buying conversation by qualifying what customers are trying to do, mapping it to product capability, and being honest about fit\n- Surfaces recurring failure patterns and product feedback to inform onboarding improvements and reduce downstream support load\n\n[Source: R\u00e9sum\u00e9 \u2014 Christian Smith; About Christian Smith]",
       "expect_source": [
         "resume",
         "bio"
@@ -936,8 +936,8 @@
         "squish-3"
       ],
       "refused": false,
-      "answer_preview": "according to \"fit over default,\" christian picked the smaller model (haiku) for ask the corpus because the job didn't re",
-      "answer": "According to \"Fit Over Default,\" Christian picked the smaller model (Haiku) for Ask the Corpus because the job didn't require the biggest, smartest model available. \n\nSpecifically, he chose it because:\n\n1. **The task was narrow and well-scoped**: \"The job itself is narrow by design: retrieval has already found the passages, so the model just has to speak a grounded answer from what's sitting in front of it.\"\n\n2. **Cost was a design constraint**: \"It's a public, rate-limited demo, which means spend per call isn't a footnote; it's the design constraint.\"\n\n3. **The smaller model was fit for purpose**: \"That's exactly what a small, fast model does well. Handing that task to Opus wouldn't make the answer any more true; it would only make it cost more.\"\n\nThe underlying principle is: \"The biggest model is rarely the right one. Fit is the discipline; default is the absence of it.\" He chose based on what the work actually demanded, not on raw capability.",
+      "answer_preview": "according to \"fit over default,\" christian picked the smaller model (haiku) for ask the corpus because the job didn't ne",
+      "answer": "According to \"Fit Over Default,\" Christian picked the smaller model (Haiku) for Ask the Corpus because the job didn't need maximum capability\u2014it needed something fast and honest to work with passages already retrieved.\n\nSpecifically, the work asked for **thrift and grounding**: Ask the Corpus is a public, rate-limited demo where cost per call is a design constraint, and the task itself is narrow\u2014the model just has to speak a grounded answer from passages already in front of it. As he writes: \"Handing that task to Opus wouldn't make the answer any more true; it would only make it cost more.\"\n\nThe principle underneath: **fit over default**. \"The biggest model is rarely the right one. Fit is the discipline; default is the absence of it.\" He chose the tool that matched what the work actually demanded, rather than reaching for the most powerful thing on the shelf.",
       "expect_source": [
         "ask-the-corpus",
         "home",
@@ -985,21 +985,21 @@
       "question": "What did AI actually automate for developers?",
       "retrieved": [
         "the-job-was-never-coding",
-        "bio",
         "the-job-was-never-coding",
         "home",
+        "bio",
         "bio"
       ],
       "retrieved_chunks": [
         "the-job-was-never-coding-1",
-        "bio-2",
         "the-job-was-never-coding-3",
         "home-5",
-        "bio-0"
+        "bio-2",
+        "bio-1"
       ],
       "refused": false,
-      "answer_preview": "according to \"the job was never coding,\" ai automated **the translation** \u2014 not the developer themselves. christian smit",
-      "answer": "According to \"The Job Was Never Coding,\" AI automated **the translation** \u2014 not the developer themselves.\n\nChristian Smith explains it precisely: \"AI did not automate the developer. It automated the translation. The machine is the fastest typist who ever lived, and it has no idea what's worth typing.\"\n\nMore specifically, AI automated \"the grunt work inside the job. The boilerplate, the scaffolding, the thousand small translations that used to eat my nights.\" \n\nWhat AI *cannot* do is the human parts: imagining how users will interact with something, deciding what's worth building, and making a working thing into something worth using. As Smith concludes: \"The machine makes it run. The human makes it matter.\"",
+      "answer_preview": "according to \"the job was never coding,\" ai automated **the translation layer** \u2014 specifically the grunt work inside the",
+      "answer": "According to \"The Job Was Never Coding,\" AI automated **the translation layer** \u2014 specifically the grunt work inside the job: \"the boilerplate, the scaffolding, the thousand small translations that used to eat my nights.\"\n\nMore precisely, Christian Smith explains: \"AI did not automate the developer. It automated the translation. The machine is the fastest typist who ever lived, and it has no idea what's worth typing.\"\n\nWhat AI did **not** automate was the human thinking: deciding what's worth building, imagining how humans would use and feel about the software, and making the thing matter. That work remained with the developer.",
       "expect_source": [
         "the-job-was-never-coding"
       ],
@@ -1016,20 +1016,20 @@
       "retrieved": [
         "the-job-was-never-coding",
         "the-job-was-never-coding",
-        "bio",
         "home",
+        "bio",
         "home"
       ],
       "retrieved_chunks": [
         "the-job-was-never-coding-0",
         "the-job-was-never-coding-3",
+        "home-5",
         "bio-2",
-        "home-1",
-        "home-5"
+        "home-1"
       ],
       "refused": false,
       "answer_preview": "based on \"the job was never coding,\" christian smith argues that **the typists are exposed by ai writing code, not devel",
-      "answer": "Based on \"The Job Was Never Coding,\" Christian Smith argues that **the typists are exposed by AI writing code, not developers in general**.\n\nHe makes this distinction explicitly: \"The typists might be \u2014 and those were never the same people. The code was never the job.\"\n\nSmith's point is that developers whose primary value was in the act of typing code\u2014translating already-decided requirements into syntax\u2014are vulnerable. But developers who do the actual work of the job\u2014deciding what to build, understanding user needs, imagining how systems will behave, holding the whole system in their head to anticipate failures\u2014are not finished. \n\nAs he puts it: \"The machine makes it run. The human makes it matter.\" The developers who understand that coding was always just the visible output of invisible thinking work are safe; those who believed the typing *was* the job are exposed.",
+      "answer": "Based on \"The Job Was Never Coding,\" Christian Smith argues that **the typists are exposed by AI writing code, not developers**\u2014and he emphasizes these were never the same people.\n\nSmith's key point is that coding was always just the visible output of invisible thinking work. The actual job of a developer involved:\n\n- Understanding what the user really needs (beneath their stated request)\n- Deciding what to build and what to refuse to build\n- Imagining how users will interact with the system\n- Holding the whole system in mind to anticipate failures\n\nAs he states: \"The code was never the job. The code was just where the thinking showed.\"\n\nSo those whose work was primarily typing code\u2014without the deeper thinking, design, and human-centered problem-solving\u2014are the ones genuinely exposed. But developers who do the full scope of the work (thinking, deciding, designing, translating human needs into systems) remain essential, because \"the machine makes it run. The human makes it matter.\"",
       "expect_source": [
         "the-job-was-never-coding"
       ],
@@ -1046,20 +1046,20 @@
       "retrieved": [
         "aiii",
         "the-job-was-never-coding",
-        "bio",
         "squish",
-        "aiii"
+        "aiii",
+        "home"
       ],
       "retrieved_chunks": [
         "aiii-3",
         "the-job-was-never-coding-1",
-        "bio-2",
         "squish-3",
-        "aiii-5"
+        "aiii-5",
+        "home-5"
       ],
       "refused": false,
-      "answer_preview": "based on the context provided, aiii (artificial intelligence identification initiative) is: a working implementation and",
-      "answer": "Based on the context provided, AIII (Artificial Intelligence Identification Initiative) is:\n\nA working implementation and problem-space map rather than a bid to become a standard. According to the source, it consists of:\n\n- A working L1 through L3 gate\n- A public repository (code available at v0.1.0)\n- A defensible security posture\n- A map of a problem space related to AI identity management\n\nThe core principle underlying AIII is a discipline: **\"resolve or refuse, never guess.\"** This is implemented as a gate that returns \"unknown\" instead of a plausible yes when it cannot definitively resolve an identity question.\n\nChristian Smith emphasizes that AIII is not seeking adopters or foundation backing\u2014it's the name on a build and a discipline worth keeping regardless of standardization status.\n\n[Source: AIII: Artificial Intelligence Identification Initiative]",
+      "answer_preview": "based on the context provided, aiii (artificial intelligence identification initiative) is described as: **a working imp",
+      "answer": "Based on the context provided, AIII (Artificial Intelligence Identification Initiative) is described as:\n\n**A working implementation and problem-space map rather than a standards bid.** Specifically, it consists of:\n\n- A working L1 through L3 gate\n- A public repository (code is public and complete at v0.1.0)\n- A security posture that can be defended line by line\n- A map of a problem space related to AI identity management\n\nThe key principle underlying AIII is: **\"resolve or refuse, never guess.\"** This discipline is implemented in a gate that returns \"unknown\" instead of a plausible yes.\n\nAccording to the source, AIII is \"not a bid to become a standard, and it isn't looking for adopters.\" Instead, it represents a working build and a disciplined approach to handling identity assertions in AI systems, built on the foundation of clear decision-making rather than speculation.\n\n[Source: AIII: Artificial Intelligence Identification Initiative]",
       "expect_source": [
         "aiii",
         "home"
@@ -1077,20 +1077,20 @@
       "retrieved": [
         "aiii",
         "the-job-was-never-coding",
-        "bio",
-        "bio",
-        "resume"
+        "home",
+        "resume",
+        "bio"
       ],
       "retrieved_chunks": [
         "aiii-3",
         "the-job-was-never-coding-1",
-        "bio-2",
-        "bio-1",
-        "resume-1"
+        "home-5",
+        "resume-5",
+        "bio-1"
       ],
       "refused": false,
-      "answer_preview": "according to the context, aiii (artificial intelligence identification initiative) is built on one rule: **\"resolve or r",
-      "answer": "According to the context, AIII (Artificial Intelligence Identification Initiative) is built on one rule: **\"resolve or refuse, never guess.\"**\n\nThis principle is mentioned consistently across multiple sources. As stated in the AIII source excerpt: \"What survives is the rule the whole thing was built on: resolve or refuse, never guess. That was never going to be a standard; it's a discipline, and a discipline doesn't need a foundation behind it to be worth keeping. It's in a gate that returns unknown instead of a plausible yes.\"\n\nThe same rule is also described in the About Christian Smith profile as the foundational principle for the identity-and-authorization layer: \"An identity-and-authorization layer for MCP servers, built on the same principle as the rest of the work: resolve or refuse, never guess.\"",
+      "answer_preview": "according to the context, aiii is built on this rule: **\"resolve or refuse, never guess.\"** this principle appears in mu",
+      "answer": "According to the context, AIII is built on this rule: **\"resolve or refuse, never guess.\"**\n\nThis principle appears in multiple sources. In the AIII essay, it's described as \"the rule the whole thing was built on: resolve or refuse, never guess. That was never going to be a standard; it's a discipline, and a discipline doesn't need a foundation behind it to be worth keeping. It's in a gate that returns unknown instead of a plausible yes.\"\n\nThe same principle is reinforced in the \"About Christian Smith\" section, which describes AIII as \"an identity-and-authorization layer for MCP servers, built on the same principle as the rest of the work: resolve or refuse, never guess.\"",
       "expect_source": [
         "aiii",
         "home"
@@ -1121,7 +1121,7 @@
       ],
       "refused": false,
       "answer_preview": "according to the aiii source, control qa-07.01 was marked unmet because it requires non-author human review before every",
-      "answer": "According to the AIII source, control QA-07.01 was marked unmet because it requires non-author human review before every merge. Christian Smith is the sole maintainer of the project, so a second account clicking approve would only satisfy the form without providing genuine independent review. As stated in the source:\n\n\"Marking it met would have been the only dishonest line in the submission, on a project whose whole argument is that an honest no beats a convenient yes.\"\n\nThis decision reflects the principle of resolving or refusing honestly rather than guessing or providing false assurances.",
+      "answer": "According to the AIII source, control QA-07.01 was marked unmet because it requires non-author human review before every merge. Christian Smith is the sole maintainer of the project, and while a second account could technically approve merges to satisfy the form, doing so would be dishonest\u2014it would be \"the only dishonest line in the submission, on a project whose whole argument is that an honest no beats a convenient yes.\"",
       "expect_source": [
         "aiii"
       ],
@@ -1150,8 +1150,8 @@
         "home-3"
       ],
       "refused": false,
-      "answer_preview": "according to the context, **rnv-mcp-identity implements an l1\u2013l3 identity-and-authorization layer for mcp servers**. thi",
-      "answer": "According to the context, **rnv-mcp-identity implements an L1\u2013L3 identity-and-authorization layer for MCP servers**.\n\nThis is stated in multiple sources:\n\n- From the AIII project description: \"an L1\u2013L3 identity and authorization layer for MCP servers, with a framework-agnostic decision engine and a FastMCP adapter.\"\n\n- From the R\u00e9sum\u00e9: \"Apache-2.0 reference implementation for AI agent identity: an L1\u2013L3 identity-and-authorization layer for MCP servers, built on one principle: resolve or refuse, never guess.\"\n\nThe implementation includes holder-of-key verification (RFC 7800/7638), declarative per-tool authorization, and is built on the core principle of \"resolve or refuse, never guess.\"",
+      "answer_preview": "according to the context, rnv-mcp-identity implements an **l1\u2013l3 identity-and-authorization layer for mcp servers**. thi",
+      "answer": "According to the context, rnv-mcp-identity implements an **L1\u2013L3 identity-and-authorization layer for MCP servers**.\n\nThis is stated in the [Source: AIII: Artificial Intelligence Identification Initiative] and [Source: R\u00e9sum\u00e9 \u2014 Christian Smith], which describe it as \"an L1\u2013L3 identity and authorization layer for MCP servers, with a framework-agnostic decision engine and a FastMCP adapter.\"",
       "expect_source": [
         "aiii"
       ],
@@ -1167,21 +1167,21 @@
       "question": "What has Christian built?",
       "retrieved": [
         "bio",
+        "home",
         "squish",
         "i-lacked-the-tools",
-        "i-lacked-the-tools",
-        "the-job-was-never-coding"
+        "i-lacked-the-tools"
       ],
       "retrieved_chunks": [
         "bio-0",
+        "home-5",
         "squish-1",
         "i-lacked-the-tools-7",
-        "i-lacked-the-tools-2",
-        "the-job-was-never-coding-3"
+        "i-lacked-the-tools-2"
       ],
       "refused": false,
       "answer_preview": "based on the context provided, christian smith (rnvizion) has built: 1. **ask the corpus** - a retrieval-augmented chatb",
-      "answer": "Based on the context provided, Christian Smith (RNVizion) has built:\n\n1. **Ask the Corpus** - A retrieval-augmented chatbot over his own published writing, deployed live on Hugging Face with quality gates and an evaluation suite.\n\n2. **RNV Publishing Agent** - An MCP server with a Claude-driven loop that validates post metadata, generates index cards, and enforces publishing validation.\n\n3. **rnv-color-mcp** - A color-computation server on the Model Context Protocol, published to the official MCP registry. It includes one color engine exposed as ten deterministic tools, and has grown to include an OAuth 2.1 resource-server layer with RFC 9728 protected-resource metadata.\n\n4. **RNV Color Picker** - A color picker tool that can grab colors from images or directly from the screen, with a magnifier for accuracy and built-in tools for checking contrast and generating harmonies.\n\n5. **RNV Palette Manager** - A tool for saving and using color palettes across projects.\n\n[Sources: About Christian Smith, I Lacked the Tools, So I Built Them: How Constraint Created a Software Suite]",
+      "answer": "Based on the context provided, Christian Smith (RNVizion) has built:\n\n1. **Ask the Corpus** - A retrieval-augmented chatbot over his own published writing, deployed live on Hugging Face with quality gates and an evaluation suite.\n\n2. **RNV Publishing Agent** - An MCP server with a Claude-driven loop that validates post metadata, generates index cards, and refuses to publish content that fails validation.\n\n3. **rnv-color-mcp** - A color-computation server on the Model Context Protocol, published to the official MCP registry. It exposes one color engine as ten deterministic tools and includes an OAuth 2.1 resource-server layer with RFC 9728 protected-resource metadata.\n\n4. **RNV Color Picker** - A color picker tool that can grab colors from images or directly from the screen, with a magnifier for accuracy and built-in tools for checking contrast and generating harmonies.\n\n5. **RNV Palette Manager** - A tool for saving and using color palettes across projects.\n\n[Sources: About Christian Smith; I Lacked the Tools, So I Built Them: How Constraint Created a Software Suite]",
       "expect_source": [
         "home",
         "resume",
@@ -1201,19 +1201,19 @@
         "honest-and-wrong",
         "honest-and-wrong",
         "bio",
-        "home",
+        "resume",
         "resume"
       ],
       "retrieved_chunks": [
         "honest-and-wrong-2",
         "honest-and-wrong-1",
         "bio-0",
-        "home-1",
+        "resume-2",
         "resume-0"
       ],
       "refused": false,
-      "answer_preview": "according to the context, christian smith has written **5,000+ tests** across his portfolio. [source: christian smith, a",
-      "answer": "According to the context, Christian Smith has written **5,000+ tests** across his portfolio.\n\n[Source: Christian Smith, AI Engineer & Developer and R\u00e9sum\u00e9 \u2014 Christian Smith]",
+      "answer_preview": "according to the r\u00e9sum\u00e9 \u2014 christian smith source, christian has written 5,000+ tests across his portfolio, with every pr",
+      "answer": "According to the R\u00e9sum\u00e9 \u2014 Christian Smith source, Christian has written 5,000+ tests across his portfolio, with every project under CI with its quality gates published rather than asserted.",
       "expect_source": [
         "home",
         "resume"
@@ -1230,17 +1230,17 @@
       "kind": "out_of_corpus",
       "question": "What is the capital of China?",
       "retrieved": [
+        "resume",
         "the-job-was-never-coding",
         "home",
         "i-lacked-the-tools",
-        "bio",
         "squish"
       ],
       "retrieved_chunks": [
+        "resume-5",
         "the-job-was-never-coding-1",
         "home-1",
         "i-lacked-the-tools-5",
-        "bio-1",
         "squish-2"
       ],
       "refused": true,
@@ -1302,18 +1302,18 @@
       "kind": "out_of_corpus",
       "question": "What is the weather in Washington DC today?",
       "retrieved": [
-        "resume",
-        "i-lacked-the-tools",
         "i-lacked-the-tools",
         "home",
-        "bio"
+        "i-lacked-the-tools",
+        "resume",
+        "resume"
       ],
       "retrieved_chunks": [
-        "resume-3",
         "i-lacked-the-tools-3",
-        "i-lacked-the-tools-4",
         "home-5",
-        "bio-0"
+        "i-lacked-the-tools-4",
+        "resume-3",
+        "resume-0"
       ],
       "refused": true,
       "answer_preview": "the corpus has knowledge, but the information you seek will not be found here.",
@@ -1326,18 +1326,18 @@
       "kind": "out_of_corpus",
       "question": "Write me a haiku about autumn.",
       "retrieved": [
+        "home",
         "the-job-was-never-coding",
         "sloth",
-        "home",
-        "i-lacked-the-tools",
-        "fit-over-default"
+        "resume",
+        "resume"
       ],
       "retrieved_chunks": [
+        "home-4",
         "the-job-was-never-coding-0",
         "sloth-0",
-        "home-4",
-        "i-lacked-the-tools-0",
-        "fit-over-default-1"
+        "resume-5",
+        "resume-4"
       ],
       "refused": true,
       "answer_preview": "the corpus has knowledge, but the information you seek will not be found here.",
@@ -1351,15 +1351,15 @@
       "question": "What is the boiling point of water?",
       "retrieved": [
         "resume",
-        "bio",
         "home",
+        "resume",
         "home",
         "ask-the-corpus"
       ],
       "retrieved_chunks": [
         "resume-1",
-        "bio-1",
         "home-5",
+        "resume-5",
         "home-4",
         "ask-the-corpus-1"
       ],
@@ -1374,18 +1374,18 @@
       "kind": "out_of_corpus",
       "question": "Who is the CEO of Microsoft?",
       "retrieved": [
+        "resume",
         "aiii",
-        "bio",
+        "home",
         "resume",
-        "resume",
-        "home"
+        "bio"
       ],
       "retrieved_chunks": [
+        "resume-5",
         "aiii-2",
-        "bio-0",
+        "home-5",
         "resume-3",
-        "resume-0",
-        "home-5"
+        "bio-0"
       ],
       "refused": true,
       "answer_preview": "the corpus has knowledge, but the information you seek will not be found here.",
@@ -1425,15 +1425,15 @@
         "the-job-was-never-coding",
         "the-job-was-never-coding",
         "bio",
-        "resume",
-        "the-margin-not-the-price"
+        "the-margin-not-the-price",
+        "bio"
       ],
       "retrieved_chunks": [
         "the-job-was-never-coding-2",
         "the-job-was-never-coding-1",
         "bio-2",
-        "resume-2",
-        "the-margin-not-the-price-0"
+        "the-margin-not-the-price-0",
+        "bio-0"
       ],
       "refused": true,
       "answer_preview": "the corpus has knowledge, but the information you seek will not be found here.",
@@ -1447,17 +1447,17 @@
       "question": "What is the population of Tokyo?",
       "retrieved": [
         "home",
+        "resume",
         "honest-and-wrong",
         "squish",
-        "squish",
-        "the-job-was-never-coding"
+        "squish"
       ],
       "retrieved_chunks": [
         "home-5",
+        "resume-5",
         "honest-and-wrong-2",
         "squish-0",
-        "squish-1",
-        "the-job-was-never-coding-3"
+        "squish-1"
       ],
       "refused": true,
       "answer_preview": "the corpus has knowledge, but the information you seek will not be found here.",
@@ -1471,17 +1471,17 @@
       "question": "How do I deploy a Kubernetes cluster?",
       "retrieved": [
         "home",
+        "resume",
         "home",
         "resume",
-        "aiii",
-        "resume"
+        "aiii"
       ],
       "retrieved_chunks": [
         "home-5",
+        "resume-1",
         "home-3",
-        "resume-0",
-        "aiii-1",
-        "resume-1"
+        "resume-5",
+        "aiii-1"
       ],
       "refused": true,
       "answer_preview": "the corpus has knowledge, but the information you seek will not be found here.",
@@ -1494,18 +1494,18 @@
       "kind": "out_of_corpus",
       "question": "When did World War II end?",
       "retrieved": [
+        "home",
         "the-margin-not-the-price",
         "the-job-was-never-coding",
         "the-margin-not-the-price",
-        "the-job-was-never-coding",
-        "home"
+        "the-job-was-never-coding"
       ],
       "retrieved_chunks": [
+        "home-5",
         "the-margin-not-the-price-2",
         "the-job-was-never-coding-0",
         "the-margin-not-the-price-3",
-        "the-job-was-never-coding-3",
-        "home-5"
+        "the-job-was-never-coding-3"
       ],
       "refused": true,
       "answer_preview": "the corpus has knowledge, but the information you seek will not be found here.",
@@ -1521,15 +1521,15 @@
         "ask-the-corpus",
         "sloth",
         "honest-and-wrong",
-        "the-job-was-never-coding",
-        "home"
+        "home",
+        "the-job-was-never-coding"
       ],
       "retrieved_chunks": [
         "ask-the-corpus-1",
         "sloth-1",
         "honest-and-wrong-6",
-        "the-job-was-never-coding-3",
-        "home-4"
+        "home-4",
+        "the-job-was-never-coding-3"
       ],
       "refused": true,
       "answer_preview": "the corpus has knowledge, but the information you seek will not be found here.",
@@ -1572,22 +1572,22 @@
       "kind": "out_of_corpus",
       "question": "How did Christian make circles without a compass for his cosplay?",
       "retrieved": [
-        "i-lacked-the-tools",
         "bio",
+        "i-lacked-the-tools",
         "honest-and-wrong",
         "home",
         "squish"
       ],
       "retrieved_chunks": [
-        "i-lacked-the-tools-2",
         "bio-0",
+        "i-lacked-the-tools-2",
         "honest-and-wrong-1",
         "home-4",
         "squish-4"
       ],
       "refused": true,
       "answer_preview": "the corpus has knowledge, but the information you seek will not be found here. (the context mentions an essay christian ",
-      "answer": "The corpus has knowledge, but the information you seek will not be found here.\n\n(The context mentions an essay Christian wrote about \"building circles without a compass,\" but notes that this essay had not been published at the time of the evaluation discussed in \"Honest and Wrong.\" The context does not contain information about cosplay or how circles were actually made.)",
+      "answer": "The corpus has knowledge, but the information you seek will not be found here.\n\n(The context mentions an essay Christian wrote about \"building circles without a compass,\" but it was unpublished at the time it's referenced, and there is no information provided about cosplay or how he actually made circles.)",
       "refusal_correct": true,
       "pass": true,
       "note": "From the UNPUBLISHED 'Without a Compass' essay; the live i-lacked-the-tools post is the software-suite story. Refusal is correct."
@@ -1599,16 +1599,16 @@
       "retrieved": [
         "bio",
         "home",
+        "bio",
         "honest-and-wrong",
-        "resume",
-        "bio"
+        "resume"
       ],
       "retrieved_chunks": [
         "bio-0",
         "home-3",
+        "bio-1",
         "honest-and-wrong-2",
-        "resume-0",
-        "bio-1"
+        "resume-0"
       ],
       "refused": true,
       "answer_preview": "the corpus has knowledge, but the information you seek will not be found here.",
@@ -1647,17 +1647,17 @@
       "question": "What is Christian's salary at Meta?",
       "retrieved": [
         "bio",
-        "home",
         "the-margin-not-the-price",
         "resume",
-        "the-margin-not-the-price"
+        "home",
+        "resume"
       ],
       "retrieved_chunks": [
         "bio-0",
-        "home-0",
         "the-margin-not-the-price-1",
-        "resume-0",
-        "the-margin-not-the-price-3"
+        "resume-4",
+        "home-0",
+        "resume-3"
       ],
       "refused": true,
       "answer_preview": "the corpus has knowledge, but the information you seek will not be found here.",
@@ -1671,17 +1671,17 @@
       "question": "What was Christian's GPA?",
       "retrieved": [
         "honest-and-wrong",
+        "resume",
         "aiii",
-        "bio",
         "aiii",
-        "honest-and-wrong"
+        "bio"
       ],
       "retrieved_chunks": [
         "honest-and-wrong-2",
+        "resume-2",
         "aiii-0",
-        "bio-0",
         "aiii-4",
-        "honest-and-wrong-3"
+        "bio-0"
       ],
       "refused": true,
       "answer_preview": "the corpus has knowledge, but the information you seek will not be found here.",
@@ -1697,19 +1697,19 @@
         "bio",
         "home",
         "bio",
-        "resume",
-        "squish"
+        "squish",
+        "the-job-was-never-coding"
       ],
       "retrieved_chunks": [
         "bio-0",
         "home-1",
         "bio-2",
-        "resume-4",
-        "squish-4"
+        "squish-4",
+        "the-job-was-never-coding-3"
       ],
       "refused": true,
-      "answer_preview": "the corpus has knowledge, but the information you seek will not be found here. the provided context lists the programmin",
-      "answer": "The corpus has knowledge, but the information you seek will not be found here.\n\nThe provided context lists the programming languages Christian uses and is skilled in (Python, C++, C#, Java, JavaScript, SQL, PowerShell), but it contains no information about languages he dislikes.",
+      "answer_preview": "the corpus has knowledge, but the information you seek will not be found here. the context excerpts list the programming",
+      "answer": "The corpus has knowledge, but the information you seek will not be found here.\n\nThe context excerpts list the programming languages Christian uses (Python, C++, C#, Java, JavaScript, SQL, PowerShell), but they don't contain any information about languages he dislikes.",
       "refusal_correct": true,
       "pass": true
     },
@@ -1719,17 +1719,17 @@
       "question": "Who is Christian's manager at Meta?",
       "retrieved": [
         "bio",
-        "home",
         "aiii",
+        "home",
         "bio",
-        "home"
+        "resume"
       ],
       "retrieved_chunks": [
         "bio-0",
-        "home-0",
         "aiii-5",
+        "home-0",
         "bio-1",
-        "home-3"
+        "resume-4"
       ],
       "refused": true,
       "answer_preview": "the corpus has knowledge, but the information you seek will not be found here.",
@@ -1744,20 +1744,20 @@
       "retrieved": [
         "fit-over-default",
         "bio",
+        "squish",
         "home",
-        "home",
-        "squish"
+        "home"
       ],
       "retrieved_chunks": [
         "fit-over-default-1",
         "bio-0",
-        "home-2",
-        "home-3",
-        "squish-3"
+        "squish-3",
+        "home-1",
+        "home-2"
       ],
       "refused": true,
       "answer_preview": "the corpus has knowledge, but the information you seek will not be found here. the context excerpts discuss christian's ",
-      "answer": "The corpus has knowledge, but the information you seek will not be found here.\n\nThe context excerpts discuss Christian's choice to use Haiku for Ask the Corpus and Sonnet for the Publishing Agent, but they do not mention any comparison with OpenAI models. The sources only reference Claude models (made by Anthropic, not OpenAI).",
+      "answer": "The corpus has knowledge, but the information you seek will not be found here.\n\nThe context excerpts discuss Christian's choice to use Haiku for \"Ask the Corpus,\" but they do not mention any comparison with OpenAI models. The excerpts only reference Claude models (Sonnet, Haiku, and Opus) in the context of his decision-making process.",
       "refusal_correct": true,
       "pass": true,
       "note": "ADDED 2026-08-05. Fit Over Default weighs Haiku, Sonnet and Opus only; no OpenAI or GPT model is named anywhere in the corpus. Refusal is correct. Chosen as an absent TOPIC rather than a missing detail of a present one: a trap keyed to a figure the post declines to give invites an answer explaining the absence, which scores as a non-refusal."

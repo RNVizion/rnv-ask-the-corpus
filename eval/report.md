@@ -1,19 +1,19 @@
 # Ask the Corpus — Eval Report
 
-_2026-10-21T04:18:58+00:00 · commit `e070b12`_
+_2026-12-31T05:08:05+00:00 · commit `2cd8e61`_
 
-_13 sources · 64 chunks · 60 cases · model `claude-haiku-4-5` · temp 0 · top-k 5_
+_13 sources · 65 chunks · 60 cases · model `claude-haiku-4-5` · temp 0 · top-k 5_
 
 _Gates: retrieval ≥ 85.0% · out-of-corpus refusal ≥ 90.0% · false refusal ≤ 10.0% · public claims 100.0%_
 
 | Metric | Value |
 | --- | --- |
-| Retrieval accuracy (in-corpus) | 100.0% |
+| Retrieval accuracy (in-corpus) | 97.4% |
 | Out-of-corpus refusal accuracy | 100.0% |
-| False-refusal rate (in-corpus) | 2.6% |
+| False-refusal rate (in-corpus) | 5.1% |
 | Public claims stated correctly | 100.0% (2 case(s)) |
 | Keyword groundedness (proxy) | 100.0% |
-| Overall pass rate | 98.3% |
+| Overall pass rate | 95.0% |
 | Cases scored / total | 60 / 60 |
 | Errored (unscored) | 0 |
 | Claude calls | 60 |
@@ -40,12 +40,12 @@ _Gates: retrieval ≥ 85.0% · out-of-corpus refusal ≥ 90.0% · false refusal 
 | bio-fields | ✅ | — | ✅ | — | ✅ |
 | bio-meta | ✅ | — | ✅ | — | ✅ |
 | res-roles | ✅ | — | ✅ | — | ✅ |
-| res-mcp | ✅ | — | ✅ | — | ✅ |
+| res-mcp | ❌ | — | ✅ | — | ❌ |
 | res-ai | ✅ | — | ✅ | — | ✅ |
 | res-count | ✅ | — | ✅ | ✅ | ✅ |
 | res-testing | ✅ | — | ✅ | — | ✅ |
 | res-education | ✅ | — | ✅ | — | ✅ |
-| res-certs | ✅ | — | ✅ | — | ✅ |
+| res-certs | ✅ | ⚠️ | — | — | ❌ |
 | res-arvr | ✅ | — | ✅ | — | ✅ |
 | atc-honest | ✅ | — | ✅ | — | ✅ |
 | atc-refusal | ✅ | ⚠️ | — | — | ❌ |

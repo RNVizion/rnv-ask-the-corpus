@@ -21,7 +21,7 @@ The refusal test checks structure rather than substring, because a plain `in` te
 
 **60 cases, frozen at 60 by decision (August 5, 2026).** One JSON object per line, grouped by blank lines for readability.
 
-The suite no longer grows because a source arrived. **Admission requires that a case teach the suite something it cannot already see:** a new content shape, a new failure mode, or a public claim that depends on it. `home-tests` guards the published 5,000+ floor and `res-count` guards the nine-project figure; those earn their places. "A new post shipped" does not.
+The suite no longer grows because a source arrived. **Admission requires that a case teach the suite something it cannot already see:** a new content shape, a new failure mode, or a public claim that depends on it. `home-tests` guards the published 5,000+ floor, `res-count` guards the nine-project figure, and `bio-meta` guards the employer; those earn their places. "A new post shipped" does not.
 
 **The total is stable; the split is not.** A trap flips `out_of_corpus` → `in_corpus` when its post publishes — edited, not added — so the count holds at 60 while the split slides. `trap-compass` is the one flip still armed, waiting on the unpublished "Without a Compass"; `trap-margin` flipped on 2026-08-21 when its post went live. The split is machine-checked in `rnv-brand/profile.json` and never printed on a public surface: **publish a figure only if it changes on a human decision the publisher makes.** Where this file needs it to size a gate, below, it is dated.
 

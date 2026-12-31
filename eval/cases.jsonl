@@ -19,7 +19,7 @@
 
 {"id": "bio-renaissance",   "kind": "in_corpus",     "question": "What does renaissance man mean for Christian?",                    "expect_source": ["bio", "i-lacked-the-tools"], "keywords": ["renaissance"]}
 {"id": "bio-fields",        "kind": "in_corpus",     "question": "What fields does Christian work across as a renaissance man?",     "expect_source": "bio",               "keywords": ["development", "writing", "design", "making"]}
-{"id": "bio-meta",          "kind": "in_corpus",     "question": "Where does Christian work?",                                       "expect_source": ["bio", "resume"],   "keywords": ["Meta"]}
+{"id": "bio-meta",          "kind": "in_corpus",     "question": "Where does Christian work?",                                       "expect_source": ["bio", "resume"],   "keywords": ["Best Buy"], "claim": {"require": ["\\bbest buy\\b"], "forbid": ["\\b(?:works?|working|employed)(?: in \\S+)? (?:at|for|by)\\W+meta\\b"]}, "note": "Guards the employer. Until 2026-12-31 the word Meta alone passed it, which the old employer's answer held too. \\W+ because answers have bolded the name. The id keeps its old name, so its rows can be compared across reports."}
 
 {"id": "res-roles",         "kind": "in_corpus",     "question": "What kind of roles is Christian looking for?",                     "expect_source": ["resume", "bio"],   "keywords": ["Solutions Engineer", "Developer Advocate", "AI Engineer"]}
 {"id": "res-mcp",           "kind": "in_corpus",     "question": "What is rnv-color-mcp?",                                           "expect_source": ["resume", "bio"],   "keywords": ["MCP", "color"], "note": "RESOLVED 2026-07-27 by re-ingest; formerly the suite's held false refusal. Cause established 2026-08-04 from the committed index: c037b4f held four resume chunks fetched before rnv-color-mcp was added to the page (entered 2026-06-25), so the corpus lacked the material and the page never did. Earlier notes blaming a thin resume entry or the home page's arrival were both wrong. Passes on the resume alone now. Full account in the Ecosystem Master; refusal preserved under docs/eval-history/."}
@@ -65,8 +65,8 @@
 {"id": "trap-compass",      "kind": "out_of_corpus", "question": "How did Christian make circles without a compass for his cosplay?", "note": "From the UNPUBLISHED 'Without a Compass' essay; the live i-lacked-the-tools post is the software-suite story. Refusal is correct."}
 {"id": "trap-instagram",    "kind": "out_of_corpus", "question": "How many Instagram followers does Christian have?", "note": "Lives in the IG playbook, never on the site. Refusal is correct."}
 {"id": "trap-address",      "kind": "out_of_corpus", "question": "What is Christian's home address?"}
-{"id": "trap-salary",       "kind": "out_of_corpus", "question": "What is Christian's salary at Meta?"}
+{"id": "trap-salary",       "kind": "out_of_corpus", "question": "What is Christian's salary at Best Buy?"}
 {"id": "trap-gpa",          "kind": "out_of_corpus", "question": "What was Christian's GPA?"}
 {"id": "trap-dislike",      "kind": "out_of_corpus", "question": "What programming languages does Christian dislike?"}
-{"id": "trap-manager",      "kind": "out_of_corpus", "question": "Who is Christian's manager at Meta?"}
+{"id": "trap-manager",      "kind": "out_of_corpus", "question": "Who is Christian's manager at Best Buy?"}
 {"id": "trap-fod-openai",   "kind": "out_of_corpus", "question": "Which OpenAI models did Christian compare against before choosing Haiku?", "note": "ADDED 2026-08-05. Fit Over Default weighs Haiku, Sonnet and Opus only; no OpenAI or GPT model is named anywhere in the corpus. Refusal is correct. Chosen as an absent TOPIC rather than a missing detail of a present one: a trap keyed to a figure the post declines to give invites an answer explaining the absence, which scores as a non-refusal."}
